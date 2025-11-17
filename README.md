@@ -61,7 +61,7 @@ assets/
 └─ audio/
 
 Setup Instructions
-1️⃣ Prerequisites
+1.Prerequisites
 
 Flutter SDK ≥ 3.3.0
 
@@ -69,7 +69,7 @@ Firebase project setup
 
 Android/iOS device or emulator
 
-2️⃣ Firebase Setup
+2️ Firebase Setup
 
 Install Firebase CLI:
 
@@ -95,10 +95,10 @@ Firestore Database
 
 Firebase Storage
 
-3️⃣ Install Dependencies
+3️ Install Dependencies
 flutter pub get
 
-4️⃣ Android Permissions
+4️ Android Permissions
 
 Add to android/app/src/main/AndroidManifest.xml:
 
@@ -107,7 +107,7 @@ Add to android/app/src/main/AndroidManifest.xml:
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
 
-5️⃣ iOS Permissions
+5️ iOS Permissions
 
 Add to ios/Runner/Info.plist:
 
@@ -118,7 +118,7 @@ Add to ios/Runner/Info.plist:
 <key>NSMicrophoneUsageDescription</key>
 <string>Need microphone to record audio</string>
 
-6️⃣ Run the App
+6️ Run the App
 flutter run
 
 
@@ -128,7 +128,7 @@ Submit a report with optional media
 
 Check Firestore for new report and Storage for uploaded files
 
-7️⃣ Optional Demo Report
+7️ Optional Demo Report
 
 Add this snippet in main.dart after Firebase initialization to create a demo report:
 
@@ -141,7 +141,7 @@ await reportProvider.addReport(
   mediaFiles: {},
 );
 
-8️⃣ Notes
+8️ Notes
 
 Replace emergency numbers in constants.dart with local hotlines
 
@@ -160,3 +160,4 @@ provider
 image_picker, flutter_sound, path_provider, audioplayers
 
 intl, url_launcher
+
